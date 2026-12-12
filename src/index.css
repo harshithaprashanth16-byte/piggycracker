@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Nunito', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #ffe6ef;
+    color: #5a2d42;
+    overflow-x: hidden;
+    user-select: none;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Fredoka', 'Nunito', sans-serif;
+  }
+}
+
+@keyframes bgDrift {
+  0% {
+    background-position: 0px 0px;
+  }
+  100% {
+    background-position: 240px 240px;
+  }
+}
+
+.pig-pattern-drift {
+  animation: bgDrift 28s linear infinite;
+}
